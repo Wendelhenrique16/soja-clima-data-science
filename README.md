@@ -1,3 +1,4 @@
+```text
 ├── data/                  # Dados brutos e tratados aqui
 ├── notebooks/             # arquivo ipynb aqui
 │   └── notebook.ipynb
